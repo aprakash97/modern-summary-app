@@ -18,7 +18,7 @@ export async function NavBar() {
             href="/"
             className="mx-8 text-xl font-bold tracking-tight text-gray-900"
           >
-            WikiMasters
+            DevWiki
           </Link>
           <NavigationMenu>
             <NavigationMenuList className="flex items-center gap-2">

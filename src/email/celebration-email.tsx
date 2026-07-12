@@ -43,9 +43,9 @@ export default async function sendCelebrationEmail(
   //   });
 
   const emailRes = await resend.emails.send({
-    from: "wikimasters <noreply@resend.dev>",
+    from: "DevWiki <noreply@resend.dev>",
     to: email,
-    subject: `✨ your article on wikimasters got ${pageView} view`,
+    subject: `✨ your article on DevWiki got ${pageView} view`,
     html: "<h1>Congrats!</h1><p>You're an amazing author</p>",
     react: (
       <CelebrationTemplate
